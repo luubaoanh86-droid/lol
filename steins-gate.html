@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ | Thành cổ Quảng Trị</title>
+
+    <!-- FONT GIỐNG FILE ok.html -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #7a1f1f;
+            --secondary: #a83232;
+            --light: #f4f6f7;
+            --dark: #2c2c2c;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Merriweather', serif;
+            background: var(--light);
+            color: var(--dark);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        /* TOP BAR */
+        .top-bar {
+            background: var(--primary);
+            color: var(--white);
+            padding: 10px 0;
+            font-size: 14px;
+        }
+
+        .top-bar .container {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        /* HEADER */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-main {
+            padding: 20px 0;
+        }
+
+        .header-main h1 {
+            color: var(--primary);
+            font-size: 32px;
+            text-transform: uppercase;
+        }
+
+        /* NAV */
+        .navbar {
+            background: var(--primary);
+        }
+
+        .navbar ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+
+        .navbar a {
+            color: var(--white);
+            padding: 15px 22px;
+            display: block;
+            font-weight: 400;
+        }
+
+        .navbar a:hover {
+            background: rgba(255,255,255,0.15);
+        }
+
+        /* HERO */
+        .hero {
+            background:
+                linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('https://quangbinhtravel.vn/wp-content/uploads/2025/02/thanh-co-quang-tri-2-1024x576.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 560px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 16px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 28px;
+            font-weight: 300;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 36px;
+            background: var(--secondary);
+            color: white;
+            border-radius: 6px;
+            font-weight: 700;
+        }
+
+        .btn:hover {
+            background: #5c1616;
+        }
+
+        footer {
+            background: #222;
+            color: #ccc;
+            padding: 25px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="top-bar">
+    <div class="container">
+        <span>Di tích lịch sử quốc gia đặc biệt</span>
+        <span>Lịch sử – Ký ức – Hòa bình</span>
+    </div>
+</div>s
+
+<header>
+    <div class="container header-main">
+        <h1>Thành cổ Quảng Trị</h1>
+    </div>
+
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Trang chủ</a></li>
+            <li><a href="ok.html">Giới thiệu</a></li>
+            <li><a href="notok.html">Thuê phim</a></li>
+            <li><a href="https://earth.google.com/web/search/Qu%E1%BA%A3ng+Tr%E1%BB%8B+Ancient+Citadel"
+>Tham quan</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Thành cổ Quảng Trị</h2>
+        <p>Nơi lắng đọng lịch sử và khát vọng hòa bình</p>
+            </div>
+</section>
+
+<footer>
+    © 2026 <span>12 Toan preservation center</span> | History – Memory – Peace
+</footer>
+
+</body>
+</html>
